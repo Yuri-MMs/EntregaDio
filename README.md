@@ -31,5 +31,7 @@ O app por ser financeiro, ele mostra em relatório as categorias que você gasto
 <img width="657" height="478" alt="image" src="https://github.com/user-attachments/assets/a2223845-8825-433c-83b5-d22c7bd99081" />
 <img width="652" height="533" alt="image" src="https://github.com/user-attachments/assets/1b179862-d1e4-4ae1-b87d-139e8207a61c" />
 
-Algumas coisas não sairam como o esperado, como a interface, mas com alguns ajustes da para ficar melhor. 
+Algumas coisas não sairam como o esperado, como a interface, mas com alguns ajustes da para ficar melhor.
+Essa parte é onde possui uma barra de tarefas que o usuário escolhe o que ele irá fazer, em metas o usuário irá colocar uma meta que queira atingir, onde ele coloca um titulo, quantos reais e o prazo. 
+<img width="653" height="574" alt="image" src="https://github.com/user-attachments/assets/fcfe4377-e112-4ad0-b5fb-ed56b6e3f05a" />
 
